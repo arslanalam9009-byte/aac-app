@@ -8,11 +8,11 @@ version = 0.1
 requirements = python3,kivy,plyer
 orientation = portrait
 fullscreen = 0
-android.api = 33
+android.api = 31
 android.minapi = 21
-android.ndk = 25b
+android.ndk = 23b
 android.archs = arm64-v8a
-android.build_tools = 33.0.2
+android.build_tools = 31.0.0
 android.accept_sdk_license = True
 
 [buildozer]
