@@ -5,7 +5,7 @@ package.domain = org.aac.app
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 0.1
-requirements = hostpython3==3.12.8,python3==3.12.8,kivy==2.3.1,plyer
+requirements = python3==3.11.5,kivy==2.3.1,plyer
 orientation = portrait
 fullscreen = 0
 android.api = 31
